@@ -1,1 +1,67 @@
-# awesome-brand-identity
+# Awesome Brand Identity [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of brand identity resources: rebrand news and critique, case studies, brand guidelines, logo archives, typography in use and mockups. Updated regularly.
+
+Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Visual Designer based in Istanbul. See also [Awesome Art Direction](https://github.com/mehmetkirlangic/awesome-art-direction) and [Awesome Framer](https://github.com/mehmetkirlangic/awesome-framer).
+
+## Contents
+- [Latest Updates](#latest-updates)
+- [News & Critique](#news--critique)
+- [Case Studies](#case-studies)
+- [Inspiration & Showcases](#inspiration--showcases)
+- [Brand Guidelines & Standards Manuals](#brand-guidelines--standards-manuals)
+- [Logo Archives & History](#logo-archives--history)
+- [Typography in Branding](#typography-in-branding)
+- [Mockups](#mockups)
+- [Awards](#awards)
+
+## Latest Updates
+
+### December 2026
+- [How Dr. Martens uses its past to build brand love](https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226) - Interview with the in-house creative lead on the new "With Bouncing Soles" platform and refreshed identity.
+- [9 brand guidelines examples from big brands](https://dribbble.com/resources/guides/brand-guidelines-examples) - Walkthrough of public guidelines from IBM, NASA, Mailchimp, Spotify, Mastercard and others, updated December 2026.
+- [The rebrands of 2026 on posts.design](https://posts.design/blog/rebrands-2026) - Roundup of this year's rebrand launches as shared on X, with notes on presenting a new identity.
+
+## News & Critique
+- [Brand New](https://www.underconsideration.com/brandnew/) - Daily logo and identity reviews with before and after comparisons by UnderConsideration.
+- [BP&O](https://bpando.org/) - Richard Baird's blog on branding, packaging and opinion, with in-depth project write-ups.
+- [It's Nice That: Rebrand](https://www.itsnicethat.com/media/rebrand) - Hundreds of rebrand stories from one of the best-known design magazines.
+- [Creative Bloq: Rebrand](https://www.creativebloq.com/tag/rebrand) - Frequently updated news on new logos and identity refreshes.
+- [Fast Company: Rebrand](https://www.fastcompany.com/section/rebrand) - Business-focused coverage of corporate and product rebrands.
+
+## Case Studies
+- [How Apple Music used sound to build its new identity](https://www.itsnicethat.com/features/apple-music-rebrand-graphic-design-spotlight-281026) - Behind the scenes of ripple visuals made from sound waves and oil.
+- [Base Design refreshes Visa's global identity](https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126) - A standalone V symbol and new typeface for a payment brand used worldwide.
+- [Standards Manual and AIGA reissue the 1977 EPA graphic standards](https://eyeondesign.aiga.org/standards-manual-imprint-teams-up-with-aiga-to-reissue-1977-epa-graphic-standards-system/) - The story behind bringing a classic Chermayeff & Geismar system back into print.
+
+## Inspiration & Showcases
+- [Identity Designed](https://identitydesigned.com/) - David Airey's showcase of brand identity projects from studios around the world.
+- [Muzli: Brand identity examples](https://muz.li/inspiration/brand-identity/) - Curated gallery of around 60 recent identities and rebrands, refreshed regularly.
+
+## Brand Guidelines & Standards Manuals
+- [Brand identity style guides on Logo Design Love](https://www.logodesignlove.com/brand-identity-style-guides) - More than 50 public style guides, from NASA and British Rail to Apple.
+- [Standards Manual](https://standardsmanual.com/pages/about) - Independent publisher that reissues classic graphic standards manuals (books are paid).
+- [NYCTA Graphics Standards Manual, Compact Edition](https://standardsmanual.com/products/nyctacompactedition) - Smaller reissue of the 1970 New York subway signage manual by Vignelli and Noorda (paid).
+
+## Logo Archives & History
+- [Logopedia](https://logos.fandom.com/wiki/Logopedia) - Community wiki that documents the logo history of thousands of brands.
+- [Logobook](https://www.logodesignlove.com/logobook) - Introduction to a community archive of original logos shown in black and white.
+- [LogoArchive](https://www.logodesignlove.com/logoarchive) - Richard Baird's collection of historical modernist marks, tagged by designer and year.
+- [Logo Histories newsletter](https://www.logohistories.com/p/the-very-best-in-historical-logo) - Newsletter pairing historical logos with contemporary brand inspiration.
+- [Logo Modernism by Jens Müller](https://www.taschen.com/en/books/graphic-design/02879/logo-modernism/) - TASCHEN book with about 6,000 trademarks from 1940 to 1980 (paid).
+
+## Typography in Branding
+- [Fonts In Use](https://fontsinuse.com/) - Searchable archive of real-world typography, indexed by typeface, format and industry.
+
+## Mockups
+- [Dark Branding Mockup by Graphicsfuel](https://www.graphicsfuel.com/dark-branding-mockup/) - Free PSD scene with letterheads, envelopes and business cards.
+- [Office Stationery Branding Mockups by Pixelbuddha](https://pixelbuddha.net/mockups/3384-office-stationery-branding-mockups) - Six stationery scenes in PSD with a commercial license (premium membership).
+
+## Awards
+- [D&AD Brand Identity Refresh](https://www.dandad.org/awards/d-ad-awards/categories/brand-identity-refresh) - Award category for redesigned identities, with 2027 entries open.
+
+## Contributing
+Suggestions are welcome. Open an issue with the link, a one-line description and the section it belongs to. Please share only resources that are live, and mark paid ones clearly.
+
+## License
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
