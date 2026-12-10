@@ -18,6 +18,9 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Fluoro refreshes Young Barbican with a neo-kitsch identity](https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126) - Saturated colour and playful graphics for the Barbican's free culture membership for 16 to 29 year olds, covered by It's Nice That.
+- [Coffee Bean Korea becomes The Coffee Seoul with a Gwanghwamun logo](https://designcompass.org/en/2026/12/09/coffee-bean-korea-coffee-seoul-rebrand/) - After its licence for The Coffee Bean & Tea Leaf mark ended, the Korean chain renamed its stores and drew the new logo from Seoul's historic gate.
+- [Brand Archive](https://brandarchive.substack.com/) - Newsletter logging new identity launches as they happen, with weekly roundups and historical features on classic marks such as NASA 1975 and Apple 1977.
 - [How Dr. Martens uses its past to build brand love](https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226) - Interview with the in-house creative lead on the new "With Bouncing Soles" platform and refreshed identity.
 - [9 brand guidelines examples from big brands](https://dribbble.com/resources/guides/brand-guidelines-examples) - Walkthrough of public guidelines from IBM, NASA, Mailchimp, Spotify, Mastercard and others, updated December 2026.
 - [The rebrands of 2026 on posts.design](https://posts.design/blog/rebrands-2026) - Roundup of this year's rebrand launches as shared on X, with notes on presenting a new identity.
