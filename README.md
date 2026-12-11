@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [The Elements of Brand Design by Katharina Sussek and Jens Müller](https://www.taschen.com/en/books/graphic-design/00604/the-elements-of-brand-design/) - New TASCHEN XL book that breaks 110 identity projects into 17 building blocks such as color, motion, sound, pictograms and generative AI, with interviews with Paula Scher and Michael Bierut (paid).
 - [Auge Design gives Burgez a brash gold-foil identity](https://bpando.org/2026/12/08/auge-smash-burger-burgez-brand-identity/) - The Milan and Florence studio repositions the Milan smash burger chain with a heavy boxed all-caps wordmark, Compacta and Roslindale type, and a gold, black and red palette carried onto foil wrappers, signage and merch.
 - [X spotted testing XVF, a variable font replacing Chirp on the web](https://designcompass.org/en/2026/12/07/x-web-font-chirp-xvf/) - Design Compass traces a new single-file variable typeface named XVF in X's web files, compares it with the 2021 Chirp brand font and notes what is still unconfirmed.
 - [Manual rebrands The Social Hub around a 12-sided clockface](https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/) - The Amsterdam studio builds the hybrid hotel and coworking brand around time, with a twelve-sided clock logo, new typography and imagery tying its stays, work, study and local spaces together.
