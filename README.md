@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Manual rebrands The Social Hub around a 12-sided clockface](https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/) - The Amsterdam studio builds the hybrid hotel and coworking brand around time, with a twelve-sided clock logo, new typography and imagery tying its stays, work, study and local spaces together.
 - [JKR gives the New York Philharmonic a baton-inspired identity](https://www.creativebloq.com/news/the-new-york-philharmonic-identity-aint-no-stuffy-orchestra-rebrand) - JKR and Commercial Type swap the orchestra's monochrome look for a flexible wordmark that moves like a conductor's baton, a bespoke NYP Display face drawn from a Bernstein-era record sleeve and a vivid palette.
 - [Dragon Rouge rebrands itself around a dragon egg and "Born from fire"](https://www.marketing-interactive.com/creative-agency-dragon-rouge-sets-brands-ablaze-with-global-rebrand) - The global branding agency recasts its own identity with an egg symbol for creation and a fire-red palette, rolled out across all its offices from December.
 - [12 brand guidelines examples with breakdowns](https://vidico.com/news/brand-guidelines-examples/) - Annotated tour of the brand guides of Mailchimp, Spotify, Slack, NASA, IBM, GitHub and others, noting what each one does well.
