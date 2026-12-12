@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Play Studio gives Midi a protest-inspired identity](https://bpando.org/2026/11/26/play-studio-midlife-womens-healthcare-brand-midi-identity-protest/) - The San Francisco and Brooklyn agency borrows the scale and directness of protest signs, with big bold type that urges women in perimenopause and menopause to take up space.
 - [Top 10 tech brands on BP&O](https://bpando.org/2026/12/07/top-10-tech-branding/) - A curated round-up of the strongest tech, app and AI identities reviewed on BP&O, with work by Pentagram, Ragged Edge, Saint Urbain and others.
 - [Nmbrs Brand Guidelines 2.0](https://brand.nmbrs.com/) - Public brand guidelines from the Dutch payroll software company; version 2.0 trims the system down to a single brand graphic and covers logo, color, type, photography, video and layouts.
 - [Smörgåsbord rebrands LOT61 coffee around Amsterdam brickwork](https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging/) - The studio gives the Amsterdam roaster a thick-and-thin hand-drawn logotype, brick-shaped coffee bags coloured by tasting notes and nods to the Amsterdam School of architecture.
