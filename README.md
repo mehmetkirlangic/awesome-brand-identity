@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Smörgåsbord rebrands LOT61 coffee around Amsterdam brickwork](https://bpando.org/2026/12/02/roots-before-rockets-lot61-coffee-packaging/) - The studio gives the Amsterdam roaster a thick-and-thin hand-drawn logotype, brick-shaped coffee bags coloured by tasting notes and nods to the Amsterdam School of architecture.
 - [Saint Urbain gives Masani Pizza a retro New York identity](https://bpando.org/2026/12/03/masani-pizza-new-york-saint-urbain-retro-design/) - The New York studio redraws a 1972 Queens pizzeria sign into the new name and pairs it with a burgundy and cream palette, an MP monogram and fast-food inspired pie boxes.
 - [Death Valley Nails identity by Studio Bookmark](https://bpando.org/2026/12/10/studio-bookmark-death-valley-nails-brand-identity-design/) - Austin studio Studio Bookmark dresses a non-toxic nail polish brand in a desert palette, a spiral snake mark, three eccentric typefaces and letterpress boxes.
 - [The Elements of Brand Design by Katharina Sussek and Jens Müller](https://www.taschen.com/en/books/graphic-design/00604/the-elements-of-brand-design/) - New TASCHEN XL book that breaks 110 identity projects into 17 building blocks such as color, motion, sound, pictograms and generative AI, with interviews with Paula Scher and Michael Bierut (paid).
