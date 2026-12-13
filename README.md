@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [DXD Studio's MAOWOO cat food packaging](https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/) - The Shenzhen studio draws the Chinese brand name as a deadpan cat face and pairs it with bright cans, coat-like stripes and a bakery-style carrier for multipacks.
 - [Play Studio gives Midi a protest-inspired identity](https://bpando.org/2026/11/26/play-studio-midlife-womens-healthcare-brand-midi-identity-protest/) - The San Francisco and Brooklyn agency borrows the scale and directness of protest signs, with big bold type that urges women in perimenopause and menopause to take up space.
 - [Top 10 tech brands on BP&O](https://bpando.org/2026/12/07/top-10-tech-branding/) - A curated round-up of the strongest tech, app and AI identities reviewed on BP&O, with work by Pentagram, Ragged Edge, Saint Urbain and others.
 - [Nmbrs Brand Guidelines 2.0](https://brand.nmbrs.com/) - Public brand guidelines from the Dutch payroll software company; version 2.0 trims the system down to a single brand graphic and covers logo, color, type, photography, video and layouts.
