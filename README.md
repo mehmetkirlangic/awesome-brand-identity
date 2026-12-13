@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [YouTube switches video titles to a font based on its wordmark](https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it) - YouTube swapped YouTube Sans for a bolder, narrower title face that looks drawn from its YouTube Marquee logotype, a useful case of brand type moving into the interface and of the legibility backlash it caused.
 - [BP&O adds Find a Studio, guides and a typeface index](https://bpando.org/2026/12/07/whats-new-on-bpo-studios-guides-typefaces-and-more/) - BP&O rebuilt its site so 15 years of identity and packaging reviews now link to searchable studio pages, discipline guides, themed collections and the typefaces used in each project.
 - [Logo design trends for 2027 by UX studio](https://www.uxstudioteam.com/ux-blog/logo-trends) - A December roundup of seven directions for marks in the year ahead, from characterful type and hand-drawn imperfection to symbols built to move, each tied to recent work by studios such as JKR, Porto Rocha and Studio Dumbar.
 - [Wedge packs Ojala frozen food in hand-painted rótulo lettering](https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226) - Montreal studio Wedge hired a third-generation Mexican signpainter to hand-letter the names and food art for a new street-food brand in the supermarket freezer aisle.
