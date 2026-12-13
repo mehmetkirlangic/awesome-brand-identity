@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Logo design trends for 2027 by UX studio](https://www.uxstudioteam.com/ux-blog/logo-trends) - A December roundup of seven directions for marks in the year ahead, from characterful type and hand-drawn imperfection to symbols built to move, each tied to recent work by studios such as JKR, Porto Rocha and Studio Dumbar.
 - [Wedge packs Ojala frozen food in hand-painted rótulo lettering](https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226) - Montreal studio Wedge hired a third-generation Mexican signpainter to hand-letter the names and food art for a new street-food brand in the supermarket freezer aisle.
 - [DXD Studio's MAOWOO cat food packaging](https://bpando.org/2026/12/09/welcome-to-the-meowtrix-maowoo-cat-food-packaging/) - The Shenzhen studio draws the Chinese brand name as a deadpan cat face and pairs it with bright cans, coat-like stripes and a bakery-style carrier for multipacks.
 - [Play Studio gives Midi a protest-inspired identity](https://bpando.org/2026/11/26/play-studio-midlife-womens-healthcare-brand-midi-identity-protest/) - The San Francisco and Brooklyn agency borrows the scale and directness of protest signs, with big bold type that urges women in perimenopause and menopause to take up space.
