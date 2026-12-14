@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [North Design gives the Sainsbury Museum and Art Centre a Foster-inspired identity](https://www.itsnicethat.com/articles/north-design-sainsbury-museum-and-art-centre-graphic-design-171126) - A brand mark of three interlocking forms drawn from Norman Foster's 1970s steel frame sketch, paired with the custom SM Baumer Mono typeface.
 - [Mother Design refreshes Major League Baseball's brand](https://www.itsnicethat.com/articles/mother-design-major-league-baseball-brand-refresh-graphic-design-project-161126) - MLB keeps its batter silhouette logo but gains five custom typefaces drawn from historic baseball lettering, a brighter palette pulled from club colours and graphic devices based on home plates and base lines.
 - [YouTube switches video titles to a font based on its wordmark](https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it) - YouTube swapped YouTube Sans for a bolder, narrower title face that looks drawn from its YouTube Marquee logotype, a useful case of brand type moving into the interface and of the legibility backlash it caused.
 - [BP&O adds Find a Studio, guides and a typeface index](https://bpando.org/2026/12/07/whats-new-on-bpo-studios-guides-typefaces-and-more/) - BP&O rebuilt its site so 15 years of identity and packaging reviews now link to searchable studio pages, discipline guides, themed collections and the typefaces used in each project.
