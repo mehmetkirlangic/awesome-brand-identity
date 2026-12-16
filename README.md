@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Made Identity gives Basel a city brand shaped by the Rhine](https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/) - The Zurich agency replaces a patchwork of city logos with one system, a wordmark whose B follows the river bend and Basler Sans, a custom typeface made with Optimo.
 - [Order draws on Subway Sun posters for Brooklyn bar Sonny's Corner](https://bpando.org/2026/11/19/sonnys-corner-bar-brooklyn-brand-identity-design-by-order/) - Case review of a bar identity built on Oppy Sans, a custom typeface made with Ben Tuttle, plus deep red signage and diamond-patterned matchbooks.
 - [Top 25 Branding of 2026 by It's Nice That](https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226) - Year-end roundup of the site's most popular branding stories, from KFC and Tinder to Rapha's six custom typefaces.
 - [Marx Design builds GoGetta's recruitment identity around a googly-eyed mascot](https://bpando.org/2026/11/24/marx-design-gogetta-recruitment-company-brand-identity-design-mascot/) - BP&O reviews the New Zealand recruiter's new look, where a black silhouette named Gigi pops up across a black, white and neon green system set in ABC Diatype.
