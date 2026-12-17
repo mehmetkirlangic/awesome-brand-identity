@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Brand Typography guide by BP&O](https://bpando.org/guides/brand-typography/) - Roundup of custom typefaces, variable fonts, type pairings and lettering in identities by studios such as Pentagram, Thonik and Collins. Some linked reviews may need a paid membership.
 - [Bold Scandinavia builds the Bonniers Konsthall identity from its triangular building](https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/) - The Stockholm gallery's glass-fronted architecture becomes a triangle that frames posters, flags and signage, paired with a custom sans serif.
 - [50 fonts designers expect to use in 2027](https://www.creativeboom.com/inspiration/top-50-fonts-in-2027/) - Creative Boom asks its community which typefaces they plan to reach for next year, with notes on how several already carry brand identities.
 - [Saint-Urbain pours chilli oil to make the Casa Macha logo](https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/) - Salsa macha branding with a dripping wordmark, a spoon-wielding chupacabra mascot and a color-coded label for each flavor.
