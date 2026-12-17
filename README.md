@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Saint-Urbain pours chilli oil to make the Casa Macha logo](https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/) - Salsa macha branding with a dripping wordmark, a spoon-wielding chupacabra mascot and a color-coded label for each flavor.
 - [Made Identity gives Basel a city brand shaped by the Rhine](https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/) - The Zurich agency replaces a patchwork of city logos with one system, a wordmark whose B follows the river bend and Basler Sans, a custom typeface made with Optimo.
 - [Order draws on Subway Sun posters for Brooklyn bar Sonny's Corner](https://bpando.org/2026/11/19/sonnys-corner-bar-brooklyn-brand-identity-design-by-order/) - Case review of a bar identity built on Oppy Sans, a custom typeface made with Ben Tuttle, plus deep red signage and diamond-patterned matchbooks.
 - [Top 25 Branding of 2026 by It's Nice That](https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226) - Year-end roundup of the site's most popular branding stories, from KFC and Tinder to Rapha's six custom typefaces.
