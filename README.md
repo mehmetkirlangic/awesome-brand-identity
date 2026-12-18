@@ -18,6 +18,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Wildish & Co rebuilds Victorious Festival around Portsmouth](https://www.transformmagazine.net/articles/2026/portsmouth-placed-at-the-heart-of-victorious-festival-s-new-identity/) - A sun mark drawn from the city's coat of arms, custom type and wave graphics shift the festival's focus from headliners to its seaside home.
+- [Transform readers' rebrand of the year 2026](https://www.transformmagazine.net/articles/2026/transform-readers-rebrand-of-the-year-2026/) - Brand designers and strategists from six continents nominate their favourite rebrands of the year, with commentary on 37 projects.
 - [Interstate gives Byron a Blackletter, awfully British identity](https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/) - The burger chain swaps Union Jack cliches for a Blackletter wordmark, a Klein-like blue, a harlequin pattern on wrappers and loose restaurant sketches by Fletcher Sibthorp.
 - [DNCO marks 70 years of Kettle's Yard with an identity built on circles](https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/) - Anniversary sub-brand for the Cambridge gallery, with a dotted 70 inspired by Jim Ede's Spiral of Stones and colour pairs taken from its 2027 exhibitions.
 - [Brand Typography guide by BP&O](https://bpando.org/guides/brand-typography/) - Roundup of custom typefaces, variable fonts, type pairings and lettering in identities by studios such as Pentagram, Thonik and Collins. Some linked reviews may need a paid membership.
