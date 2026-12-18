@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Interstate gives Byron a Blackletter, awfully British identity](https://bpando.org/2026/12/17/byron-burgers-britishness-interstate/) - The burger chain swaps Union Jack cliches for a Blackletter wordmark, a Klein-like blue, a harlequin pattern on wrappers and loose restaurant sketches by Fletcher Sibthorp.
 - [DNCO marks 70 years of Kettle's Yard with an identity built on circles](https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/) - Anniversary sub-brand for the Cambridge gallery, with a dotted 70 inspired by Jim Ede's Spiral of Stones and colour pairs taken from its 2027 exhibitions.
 - [Brand Typography guide by BP&O](https://bpando.org/guides/brand-typography/) - Roundup of custom typefaces, variable fonts, type pairings and lettering in identities by studios such as Pentagram, Thonik and Collins. Some linked reviews may need a paid membership.
 - [Bold Scandinavia builds the Bonniers Konsthall identity from its triangular building](https://bpando.org/2026/12/16/bold-scandinavia-art-gallery-bonniers-konsthall/) - The Stockholm gallery's glass-fronted architecture becomes a triangle that frames posters, flags and signage, paired with a custom sans serif.
