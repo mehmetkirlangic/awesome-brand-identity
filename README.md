@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Marcello Maloberti hand-draws the Sanremo 2027 logo](https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate) - The Italian song festival answers last year's AI visuals backlash with a looping, irregular hand-lettered S by the artist, a mark that has split designers and inspired parodies.
 - [Oreo flattens its 25-year-old logo for 2027](https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it) - A leaked first look at Oreo's new wordmark, which keeps the thick blue border but swaps the 2001 logo's 3D gradients and tilt for flat, rounded lettering.
 - [Wildish & Co rebuilds Victorious Festival around Portsmouth](https://www.transformmagazine.net/articles/2026/portsmouth-placed-at-the-heart-of-victorious-festival-s-new-identity/) - A sun mark drawn from the city's coat of arms, custom type and wave graphics shift the festival's focus from headliners to its seaside home.
 - [Transform readers' rebrand of the year 2026](https://www.transformmagazine.net/articles/2026/transform-readers-rebrand-of-the-year-2026/) - Brand designers and strategists from six continents nominate their favourite rebrands of the year, with commentary on 37 projects.
