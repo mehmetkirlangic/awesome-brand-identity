@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Rethink draws a willow-tree emblem for Vancouver's Hotel Willo](https://logos-world.net/hotel-willo-unveils-new-logo-and-brand-identity/) - A looping single-weight line forms the canopy and trunk of the mark, set beside a rounded Youth wordmark in navy with yellow, pink, green and light blue accents for the YWCA BC-owned hotel.
 - [Bielke & Yang names and brands Ytri, an island retreat in Norway's Træna archipelago](https://logos-world.net/ytri-unveils-new-logo-and-brand-identity/) - The Oslo agency built the identity around a "Y" that doubles as a mountain mirrored in the sea, paired with Ytri Flare, a custom wordmark typeface by Bobby Tannam, and signage in aged copper and leftover terrazzo.
 - [2027 logo design trends by GoDaddy](https://www.godaddy.com/resources/skills/logo-design-trends-2027) - Five logo directions for the year ahead, from wobbly hand-drawn linework and fused letterforms to postmark motifs and gothic-inspired serifs, each with examples.
 - [Unfound Studio gives oral care newcomer Thredy a pink, star-led identity](https://www.transformmagazine.net/articles/2026/new-oral-health-brand-thredy-launches-with-lifestyle-led-identity/) - The London studio built strategy, art direction and voice for the new brand, pairing a bold pink palette and a star-shaped graphic device with matchbox-style packs made to carry and share.
