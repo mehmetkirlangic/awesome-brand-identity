@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Bielke & Yang names and brands Ytri, an island retreat in Norway's Træna archipelago](https://logos-world.net/ytri-unveils-new-logo-and-brand-identity/) - The Oslo agency built the identity around a "Y" that doubles as a mountain mirrored in the sea, paired with Ytri Flare, a custom wordmark typeface by Bobby Tannam, and signage in aged copper and leftover terrazzo.
 - [2027 logo design trends by GoDaddy](https://www.godaddy.com/resources/skills/logo-design-trends-2027) - Five logo directions for the year ahead, from wobbly hand-drawn linework and fused letterforms to postmark motifs and gothic-inspired serifs, each with examples.
 - [Unfound Studio gives oral care newcomer Thredy a pink, star-led identity](https://www.transformmagazine.net/articles/2026/new-oral-health-brand-thredy-launches-with-lifestyle-led-identity/) - The London studio built strategy, art direction and voice for the new brand, pairing a bold pink palette and a star-shaped graphic device with matchbox-style packs made to carry and share.
 - [Marcello Maloberti hand-draws the Sanremo 2027 logo](https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate) - The Italian song festival answers last year's AI visuals backlash with a looping, irregular hand-lettered S by the artist, a mark that has split designers and inspired parodies.
