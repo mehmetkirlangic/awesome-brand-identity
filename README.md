@@ -18,6 +18,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [How custom typefaces became football clubs' secret weapon](https://www.creativebloq.com/features/how-typography-became-footballs-unlikely-secret-weapon) - Monotype's Phil Garnham on why clubs like Arsenal, Fulham and Sporting CP commission their own fonts, and why fans should be involved early in shaping them.
 - [Rethink draws a willow-tree emblem for Vancouver's Hotel Willo](https://logos-world.net/hotel-willo-unveils-new-logo-and-brand-identity/) - A looping single-weight line forms the canopy and trunk of the mark, set beside a rounded Youth wordmark in navy with yellow, pink, green and light blue accents for the YWCA BC-owned hotel.
 - [Bielke & Yang names and brands Ytri, an island retreat in Norway's Træna archipelago](https://logos-world.net/ytri-unveils-new-logo-and-brand-identity/) - The Oslo agency built the identity around a "Y" that doubles as a mountain mirrored in the sea, paired with Ytri Flare, a custom wordmark typeface by Bobby Tannam, and signage in aged copper and leftover terrazzo.
 - [2027 logo design trends by GoDaddy](https://www.godaddy.com/resources/skills/logo-design-trends-2027) - Five logo directions for the year ahead, from wobbly hand-drawn linework and fused letterforms to postmark motifs and gothic-inspired serifs, each with examples.
